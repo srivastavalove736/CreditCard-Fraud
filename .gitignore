@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.env
+.DS_Storedata/creditcard.csv
+creditcard.csv
+venv/
+__pycache__/
