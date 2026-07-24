@@ -1,9 +1,11 @@
-pandas
-numpy
-scikit-learn
-imbalanced-learn
-xgboost
 streamlit
 joblib
+numpy
+pandas
+scikit-learn
+xgboost
+plotly
 matplotlib
-seaborn
+shap
+streamlit-lottie
+requests
